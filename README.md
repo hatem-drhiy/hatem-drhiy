@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hatem DRHIY — profil développeur Android et Kotlin, style terminal. 1er prix en robotique — Club InnoTech AI, El Jadida](https://raw.githubusercontent.com/monkey1532/monkey1532/5056018a961e2e72029ed6d9ae9810c00a73518d/profile-terminal.svg)
+![Hatem DRHIY — profil développeur Android et Kotlin, style terminal. 1er prix en robotique à El Jadida, club InnoTech AI de la Faculté polydisciplinaire de Sidi Bennour](https://raw.githubusercontent.com/monkey1532/monkey1532/23d4772f0e36db9356e4d27eef489f57c893aeed/profile-terminal.svg)
 
 **Développement mobile Android · Kotlin / XML**
 
