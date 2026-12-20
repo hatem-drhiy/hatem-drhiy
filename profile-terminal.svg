@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 526" width="900" height="526" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" role="img" aria-labelledby="title desc">
 <title id="title">Hatem DRHIY — Android developer terminal</title><desc id="desc">ASCII Android robot next to Hatem's skills, Linux systems, robotics projects, internship goal and first prize in robotics.</desc>
 <defs><linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#121E32"/><stop offset="1" stop-color="#0A1220"/></linearGradient></defs>
-<rect x="1" y="1" width="898" height="524" rx="20" fill="url(#panel)" stroke="#60789C" stroke-width="2"/>
-<path d="M2 46h896M274 68v421" stroke="#344A68"/>
+<rect x="1" y="1" width="898" height="548" rx="20" fill="url(#panel)" stroke="#60789C" stroke-width="2"/>
+<path d="M2 46h896M274 68v445" stroke="#344A68"/>
 <circle cx="23" cy="24" r="5" fill="#FF8593"/><circle cx="41" cy="24" r="5" fill="#FFD57A"/><circle cx="59" cy="24" r="5" fill="#9CF6B1"/>
 <g font-family="DejaVu Sans Mono,monospace">
 <text x="79" y="29" font-size="14" fill="#CAD9F1">monkey1532 / profile.terminal</text><text x="878" y="29" text-anchor="end" font-size="13" fill="#A6BEDC">ANDROID / KOTLIN</text>
@@ -13,6 +13,6 @@
 <path d="M300 163h572" stroke="#344A68"/>
 <g font-size="16"><text x="300" y="193" fill="#FFD57A">STACK.MOBILE</text><text x="459" y="193" fill="#EEF5FF">Kotlin · XML · Flutter</text><text x="300" y="224" fill="#87E9FF">STACK.WEB</text><text x="459" y="224" fill="#EEF5FF">HTML · CSS · JavaScript</text><text x="300" y="255" fill="#CDB7FF">FOCUS</text><text x="459" y="255" fill="#EEF5FF">Apps Android &amp; géolocalisation</text><text x="300" y="286" fill="#A7F6BF">STATUS</text><text x="459" y="286" fill="#EEF5FF">Recherche de stage PFE mobile</text></g>
 <g font-size="16"><text x="300" y="317" fill="#87E9FF">OS</text><text x="459" y="317" fill="#EEF5FF">Ubuntu · Kali Linux</text><text x="300" y="348" fill="#FFD57A">IOT / ROBOT</text><text x="459" y="348" fill="#EEF5FF">ESP32-S3 · Arduino Uno</text><text x="300" y="379" fill="#A7F6BF">PROJETS IOT</text><text x="459" y="379" fill="#EEF5FF">Suiveur de ligne · Robot bipède</text></g>
-<rect x="289" y="394" width="583" height="57" rx="8" fill="#2C261D" stroke="#8A6D39"/><g font-size="16"><text x="301" y="418" fill="#FFD57A" font-weight="700">DISTINCTION</text><text x="459" y="418" fill="#FFF4D9" font-weight="700">1er prix en robotique</text><text x="459" y="440" fill="#F5DDAE" font-size="14">Club InnoTech AI · El Jadida</text></g>
-<path d="M300 469h572" stroke="#344A68"/><text x="300" y="495" fill="#87E9FF" font-size="14">$</text><rect x="316" y="482" width="9" height="16" rx="1" fill="#A7F6BF"/>
+<rect x="289" y="394" width="583" height="80" rx="8" fill="#2C261D" stroke="#8A6D39"/><g font-size="16"><text x="301" y="418" fill="#FFD57A" font-weight="700">DISTINCTION</text><text x="459" y="418" fill="#FFF4D9" font-weight="700">1er prix en robotique</text><text x="459" y="440" fill="#F5DDAE" font-size="14">Club InnoTech AI · Concours à El Jadida</text><text x="459" y="461" fill="#F5DDAE" font-size="14">Faculté polydisciplinaire de Sidi Bennour</text></g>
+<path d="M300 493h572" stroke="#344A68"/><text x="300" y="519" fill="#87E9FF" font-size="14">$</text><rect x="316" y="506" width="9" height="16" rx="1" fill="#A7F6BF"/>
 </g></svg>
