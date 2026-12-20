@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hatem DRHIY — profil développeur Android et Kotlin, style terminal](./profile-terminal.svg)
+![Hatem DRHIY — profil développeur Android et Kotlin, style terminal](https://raw.githubusercontent.com/monkey1532/monkey1532/6285bb9c88a7a9c02fce8a82156bc5d3db526522/profile-terminal.svg)
 
 **Développement mobile Android · Kotlin / XML**
 
