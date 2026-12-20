@@ -25,6 +25,12 @@
 ![CSS](https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=A7B8FF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
+**Langages et systèmes**
+
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=FFD343)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=FF875E)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=8CB8FF)
+
 ## Projets mobiles
 
 ### [Suivi Livraison](https://github.com/monkey1532/suivi_livraison)
@@ -34,6 +40,21 @@ Application Android de suivi des livraisons. La géolocalisation sert à calcule
 ### [Presence Manager](https://github.com/monkey1532/Presence_manager)
 Application Android pour simplifier l’appel et organiser le suivi des présences des apprenants.  
 `Kotlin` · `XML` · `Android Studio`
+
+## Réseaux et réparation
+
+- **Réseaux :** configuration de routeurs et de commutateurs (switches), interconnexion de routeurs et mise en place de topologies locales avec switches et hubs.
+- **Réparation de smartphones :** diagnostic et dépannage matériel et logiciel.
+
+## IoT et robotique
+
+![ESP32](https://img.shields.io/badge/ESP32-161B22?style=for-the-badge&logo=espressif&logoColor=FF8792)
+![Arduino](https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino&logoColor=66DED4)
+
+| Projet | Ce que j’ai réalisé |
+| :--- | :--- |
+| **Robot suiveur de ligne** · Arduino Uno | Conception et programmation d’un robot qui suit un tracé. |
+| **Robot bipède** · ESP32-S3 | Développement et programmation d’un prototype de robot bipède. |
 
 ---
 
