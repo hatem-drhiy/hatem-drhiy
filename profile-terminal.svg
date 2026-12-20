@@ -1,14 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" role="img" aria-labelledby="title desc">
-<title id="title">Hatem DRHIY — Android developer terminal</title><desc id="desc">ASCII Android robot next to Hatem's skills, Linux systems, robotics projects, internship goal and first prize in robotics.</desc>
+<title id="title">Hatem DRHIY — Android developer terminal</title><desc id="desc">ASCII portrait of Hatem next to his skills, Linux systems, robotics projects, internship goal and first prize in robotics.</desc>
 <defs><linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#121E32"/><stop offset="1" stop-color="#0A1220"/></linearGradient></defs>
 <rect x="1" y="1" width="898" height="548" rx="20" fill="url(#panel)" stroke="#60789C" stroke-width="2"/>
 <path d="M2 46h896M274 68v445" stroke="#344A68"/>
 <circle cx="23" cy="24" r="5" fill="#FF8593"/><circle cx="41" cy="24" r="5" fill="#FFD57A"/><circle cx="59" cy="24" r="5" fill="#9CF6B1"/>
 <g font-family="DejaVu Sans Mono,monospace">
 <text x="79" y="29" font-size="14" fill="#CAD9F1">monkey1532 / profile.terminal</text><text x="878" y="29" text-anchor="end" font-size="13" fill="#A6BEDC">ANDROID / KOTLIN</text>
-<g font-weight="700" font-size="17" fill="#A7F6BF" xml:space="preserve">
-<text x="50" y="100">   \        /</text><text x="50" y="121">    .------.</text><text x="50" y="142">   /  o  o  \</text><text x="50" y="163">  /__________\</text><text x="50" y="184">  |  ANDROID |</text><text x="50" y="205">[]|          |[]</text><text x="50" y="226">  '----------'</text><text x="50" y="247">     ||  ||</text></g>
-<text x="50" y="294" font-size="14" fill="#7DE7FF">[DEV MODE: ON]</text>
+<g font-size="8.6" fill="#9DF1D0" xml:space="preserve"><text x="28" y="100"></text>
+<text x="28" y="109"></text>
+<text x="28" y="118">              ..........</text>
+<text x="28" y="127">            ............:.</text>
+<text x="28" y="136">          .......::::......</text>
+<text x="28" y="145">         ....:--=*++++=:....</text>
+<text x="28" y="154">         :..:=*#######*+-...</text>
+<text x="28" y="163">         ..:=*######*+==+-..</text>
+<text x="28" y="172">         ..-===+*###++++==:.</text>
+<text x="28" y="181">         ..--+*+**#***++++-:</text>
+<text x="28" y="190">          .-++++**********==+:</text>
+<text x="28" y="199">          .=*+*##*##*####*=+#=</text>
+<text x="28" y="208">         :==+*##%**#+*###*=+%-</text>
+<text x="28" y="217">         -#+=*###+=+==+*#+=**.</text>
+<text x="28" y="226">         .*#=+**+++***+**+=-.</text>
+<text x="28" y="235">          :**=**#*#**##*++-</text>
+<text x="28" y="244">           ..:+***#**#**+==.</text>
+<text x="28" y="253">              =++===+=--=++.</text>
+<text x="28" y="262">              :*+-::--:=***-</text>
+<text x="28" y="271">              .***+++******=-.</text>
+<text x="28" y="280">           .:==*##*####*##*++%#=:</text>
+<text x="28" y="289">       .:=*%@#=##########%%++@@@%#*+=:.</text>
+<text x="28" y="298">    .-+#%%@@@%=#@%@%%%@@@@%=*@%%@@@@@@%#+-</text>
+<text x="28" y="307">  :*%%@@%%%@%@*+@@@@@@@@@@#=#@%@%%%%%%@@@%</text>
+<text x="28" y="316">:*%@@@@@@@@@@@%=*@@@@@@@@@*=%@@@@@@@@@@@%@</text>
+<text x="28" y="325">%@@@@@@@@@@@@@@*=%@@@@@@@%++@@@@@@@@@@@@@@</text>
+<text x="28" y="334">@@@@@@@@@@@@@@@%=*@@@@@@@#=*@@@@@@@@@@@@@@</text>
+<text x="28" y="343">@@@@@@@@@@@@@@@@++%@@@@@@#+#@@@@@@@@@@@@@@</text></g>
+<text x="50" y="373" font-size="14" fill="#7DE7FF">[DEV MODE: ON]</text>
 <text x="300" y="82" fill="#87E9FF" font-size="15">$ whoami</text><text x="300" y="116" fill="#F5F8FF" font-size="30" font-weight="700">HATEM DRHIY</text><text x="300" y="145" fill="#BCCEE9" font-size="16">Développement mobile · Android</text>
 <path d="M300 163h572" stroke="#344A68"/>
 <g font-size="16"><text x="300" y="193" fill="#FFD57A">STACK.MOBILE</text><text x="459" y="193" fill="#EEF5FF">Kotlin · XML · Flutter</text><text x="300" y="224" fill="#87E9FF">STACK.WEB</text><text x="459" y="224" fill="#EEF5FF">HTML · CSS · JavaScript</text><text x="300" y="255" fill="#CDB7FF">FOCUS</text><text x="459" y="255" fill="#EEF5FF">Apps Android &amp; géolocalisation</text><text x="300" y="286" fill="#A7F6BF">STATUS</text><text x="459" y="286" fill="#EEF5FF">Recherche de stage PFE mobile</text></g>
