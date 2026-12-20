@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hatem DRHIY — profil développeur Android et Kotlin, style terminal](https://raw.githubusercontent.com/monkey1532/monkey1532/6285bb9c88a7a9c02fce8a82156bc5d3db526522/profile-terminal.svg)
+![Hatem DRHIY — profil développeur Android et Kotlin, style terminal. 1er prix en robotique — Club InnoTech AI, El Jadida](https://raw.githubusercontent.com/monkey1532/monkey1532/5056018a961e2e72029ed6d9ae9810c00a73518d/profile-terminal.svg)
 
 **Développement mobile Android · Kotlin / XML**
 
@@ -57,5 +57,9 @@ Application Android pour simplifier l’appel et organiser le suivi des présenc
 | **Robot bipède** · ESP32-S3 | Développement et programmation d’un prototype de robot bipède. |
 
 ---
+
+## Distinction
+
+🏆 **1er prix en robotique** — compétition organisée à **El Jadida** par le club **InnoTech AI** (Faculté polydisciplinaire de Sidi Bennour).
 
 > **En ce moment :** j’approfondis les coroutines, les notifications et les services Android. Je cherche un **stage PFE en développement mobile**.
