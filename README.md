@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hatem DRHIY
+![Hatem DRHIY — profil développeur Android et Kotlin, style terminal](./profile-terminal.svg)
 
-**Développement mobile · Android & Kotlin**
-
-Étudiant en développement digital au Maroc. Je crée des applications Android autour de besoins concrets : suivi de livraison, géolocalisation et gestion des présences.
+**Développement mobile Android · Kotlin / XML**
 
 [Voir mes projets ↓](#projets-mobiles) · [Tous mes dépôts](https://github.com/monkey1532?tab=repositories)
 
