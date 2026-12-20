@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 362" width="900" height="362" role="img" aria-labelledby="title desc">
-<title id="title">Hatem DRHIY — Android developer terminal</title><desc id="desc">ASCII Android robot next to Hatem's skills and internship goal.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 455" width="900" height="455" role="img" aria-labelledby="title desc">
+<title id="title">Hatem DRHIY — Android developer terminal</title><desc id="desc">ASCII Android robot next to Hatem's skills, Linux systems, robotics projects and internship goal.</desc>
 <defs><linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#121E32"/><stop offset="1" stop-color="#0A1220"/></linearGradient></defs>
-<rect x="1" y="1" width="898" height="360" rx="20" fill="url(#panel)" stroke="#60789C" stroke-width="2"/>
-<path d="M2 46h896M274 68v257" stroke="#344A68"/>
+<rect x="1" y="1" width="898" height="453" rx="20" fill="url(#panel)" stroke="#60789C" stroke-width="2"/>
+<path d="M2 46h896M274 68v350" stroke="#344A68"/>
 <circle cx="23" cy="24" r="5" fill="#FF8593"/><circle cx="41" cy="24" r="5" fill="#FFD57A"/><circle cx="59" cy="24" r="5" fill="#9CF6B1"/>
 <g font-family="DejaVu Sans Mono,monospace">
 <text x="79" y="29" font-size="14" fill="#CAD9F1">monkey1532 / profile.terminal</text><text x="878" y="29" text-anchor="end" font-size="13" fill="#A6BEDC">ANDROID / KOTLIN</text>
@@ -12,5 +12,6 @@
 <text x="300" y="82" fill="#87E9FF" font-size="15">$ whoami</text><text x="300" y="116" fill="#F5F8FF" font-size="30" font-weight="700">HATEM DRHIY</text><text x="300" y="145" fill="#BCCEE9" font-size="16">Développement mobile · Android</text>
 <path d="M300 163h572" stroke="#344A68"/>
 <g font-size="16"><text x="300" y="193" fill="#FFD57A">STACK.MOBILE</text><text x="459" y="193" fill="#EEF5FF">Kotlin · XML · Flutter</text><text x="300" y="224" fill="#87E9FF">STACK.WEB</text><text x="459" y="224" fill="#EEF5FF">HTML · CSS · JavaScript</text><text x="300" y="255" fill="#CDB7FF">FOCUS</text><text x="459" y="255" fill="#EEF5FF">Apps Android &amp; géolocalisation</text><text x="300" y="286" fill="#A7F6BF">STATUS</text><text x="459" y="286" fill="#EEF5FF">Recherche de stage PFE mobile</text></g>
-<path d="M300 305h572" stroke="#344A68"/><text x="300" y="331" fill="#87E9FF" font-size="14">$</text><rect x="316" y="318" width="9" height="16" rx="1" fill="#A7F6BF"/>
+<g font-size="16"><text x="300" y="317" fill="#87E9FF">OS</text><text x="459" y="317" fill="#EEF5FF">Ubuntu · Kali Linux</text><text x="300" y="348" fill="#FFD57A">IOT / ROBOT</text><text x="459" y="348" fill="#EEF5FF">ESP32-S3 · Arduino Uno</text><text x="300" y="379" fill="#A7F6BF">PROJETS IOT</text><text x="459" y="379" fill="#EEF5FF">Suiveur de ligne · Robot bipède</text></g>
+<path d="M300 398h572" stroke="#344A68"/><text x="300" y="424" fill="#87E9FF" font-size="14">$</text><rect x="316" y="411" width="9" height="16" rx="1" fill="#A7F6BF"/>
 </g></svg>
