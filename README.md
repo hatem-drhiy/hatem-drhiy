@@ -1,10 +1,10 @@
 <div align="center">
 
-![Hatem DRHIY — profil développeur Android et Kotlin, style terminal. 1er prix en robotique à El Jadida, club InnoTech AI de la Faculté polydisciplinaire de Sidi Bennour](https://raw.githubusercontent.com/monkey1532/monkey1532/b013b8f8cfaa17f171b41403615500b87c5f50f8/profile-portrait.svg)
+![Hatem DRHIY — profil développeur Android et Kotlin, style terminal. 1er prix en robotique à El Jadida, club InnoTech AI de la Faculté polydisciplinaire de Sidi Bennour](https://raw.githubusercontent.com/hatem-drhiy/hatem-drhiy/ab994b356901329309194d3208d95da755d95e51/profile-portrait.svg)
 
 **Développement mobile Android · Kotlin / XML**
 
-[Voir mes projets ↓](#projets-mobiles) · [Tous mes dépôts](https://github.com/monkey1532?tab=repositories)
+[Voir mes projets ↓](#projets-mobiles) · [Tous mes dépôts](https://github.com/hatem-drhiy?tab=repositories)
 
 </div>
 
@@ -33,11 +33,11 @@
 
 ## Projets mobiles
 
-### [Suivi Livraison](https://github.com/monkey1532/suivi_livraison)
+### [Suivi Livraison](https://github.com/hatem-drhiy/suivi_livraison)
 Application Android de suivi des livraisons. La géolocalisation sert à calculer la distance et la durée d’un trajet.  
 `Kotlin` · `XML` · `GPS`
 
-### [Presence Manager](https://github.com/monkey1532/Presence_manager)
+### [Presence Manager](https://github.com/hatem-drhiy/Presence_manager)
 Application Android pour simplifier l’appel et organiser le suivi des présences des apprenants.  
 `Kotlin` · `XML` · `Android Studio`
 
